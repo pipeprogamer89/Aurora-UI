@@ -75,7 +75,7 @@ Módulo LSPosed/Vector enfocado **exclusivamente en la personalización visual**
 ## Instalación
 
 ### Desde el APK publicado
-1. Descarga `AuroraUI.apk` desde la sección **[Releases](../../releases)**.
+1. Descarga `AuroraUI.apk` desde la sección **[Releases](https://github.com/pipeprogamer89/Aurora-UI/releases)**.
 2. Instálalo en el teléfono.
 3. Abre **LSPosed/Vector**, activa el módulo **Aurora UI** y selecciona como alcance **USB Audio Player Pro**.
 4. Fuerza la detención de UAPP y vuelve a abrirla.
