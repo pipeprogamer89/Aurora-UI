@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aurora UI</string>
+    <string name="app_author">pipecitooficial</string>
+    <string name="xposed_description">Aurora UI por pipecitooficial — Módulo LSPosed de interfaz (UI/UX) para USB Audio Player Pro: letras sincronizadas por palabra, vidrio, Material You, geometría, tipografía y reglas editables en vivo. Solo UI: no modifica audio, DSP ni bit-perfect.</string>
+</resources>
